@@ -8,7 +8,7 @@
     --primary-bg: #05080f;
     --secondary-bg: rgba(10, 25, 50, 0.3);
     --accent-red: #ff3b5f;
-    --accent-blue: #00d2ff;
+    --accent-blue: #e1ff00ff;
     --accent-green: #28a745;
     --accent-gold: #ffc300; 
     --text-primary: #f0f0f0;
@@ -20,11 +20,11 @@
     --success-green: #39ff14;
     --warning-orange: #ff9800;
     --error-red: var(--accent-red);
-    --ice-blue: #7dffff;
+    --ice-blue: #4c00ff;
     --ice-glow: rgba(125, 255, 255, 0.7);
-    --primary-color: #6a0dad;
+    --primary-color: #2b00ff;
     --secondary-color: #ff4d94;
-    --accent-color: #00ffff;
+    --accent-color: #000dff;
     --dark-bg: #0a0a1a;
     --card-bg: rgba(20, 10, 40, 0.7);
     --fakhm-bg: #000010; /* Black-blue background */
